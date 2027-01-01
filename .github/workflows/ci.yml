@@ -109,7 +109,7 @@ jobs:
         lcov --directory ./build/test --capture --output-file coverage.info --ignore-errors mismatch,unused --exclude '*/catch2/*'
 
     - name: Upload C++ coverage to Codecov
-      uses: codecov/codecov-action@v7.1.1
+      uses: codecov/codecov-action@v7.2.0
       with:
         fail_ci_if_error: true
         files: ${{github.workspace}}/coverage.info,coverage.xml
